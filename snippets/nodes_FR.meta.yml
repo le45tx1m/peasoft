@@ -9,14 +9,6 @@ proxies:
   sni: 130.49.179.132
   tls: false
   type: hysteria2
-- name: 🇫🇷FR_1|1.1MB/s
-  password: dongtaiwang.com
-  port: 23550
-  server: ip5.934618.xyz
-  skip-cert-verify: true
-  sni: ip5.934618.xyz
-  type: anytls
-  udp: true
 - name: FR_speednode_0007
   port: 6103
   server: 87.98.174.157

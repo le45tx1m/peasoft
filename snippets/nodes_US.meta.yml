@@ -1,12 +1,4 @@
 proxies:
-- name: 🇺🇸238789 | ⚡️Telegram = t.me/S...
-  password: aeMYG6D9j9a9WwKELztMbmoo
-  port: 443
-  server: 107.174.40.74
-  skip-cert-verify: true
-  sni: www.microsoft.com
-  tls: false
-  type: hysteria2
 - name: 🇺🇸139909 | ⚡️Telegram = t.me/S...
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
   port: 443
@@ -63,7 +55,7 @@ proxies:
   sni: us014.fjolskylduoryggisverndar.com
   type: anytls
   udp: true
-- name: 🇺🇸US_3|1.2MB/s
+- name: 🇺🇸 美国|@ripaojiedian
   password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
   port: 443
   server: us010.fjolskylduoryggisverndar.com
@@ -105,38 +97,6 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: '%2Fws'
-- name: 🇺🇸US_1|1.3MB/s
-  password: wxm83mqupmpl
-  port: 44445
-  server: brd.superproxy.io
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: brd-customer-hl_4f3e0f76-zone-isp_proxy1-ip-31.204.16.90
-- client-fingerprint: chrome
-  name: 🇺🇸US_2|2.3MB/s
-  network: ws
-  port: 443
-  server: u88s.trx166.com
-  servername: u88s.trx166.com
-  skip-cert-verify: false
-  sni: u88s.trx166.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 23023471-fac2-4ed0-b2d0-7bd3c7d175ad
-  ws-opts:
-    headers:
-      Host: u88s.trx166.com
-    path: /vless
-- name: 🇺🇸US_4|1.5MB/s
-  password: ''
-  port: '443'
-  server: 68.235.56.51
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: ''
 - name: US_speednode_0027
   port: 443
   server: 172.64.69.89
