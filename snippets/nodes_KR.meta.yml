@@ -1,16 +1,32 @@
 proxies:
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇰🇷KR_1|4.3MB/s
-  network: tcp
-  port: '20105'
-  reality-opts:
-    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
-    short-id: '!!str c6c33208'
-  server: rwrs76xye.zf-node.552213.xyz
-  servername: makona.is
+  name: 🇰🇷 韩国|@ripaojiedian
+  network: ws
+  port: 18245
+  server: 211.219.251.27
+  servername: senflarelink-node-l0zzug.pages.dev
+  skip-cert-verify: true
+  tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
-  xudp: true
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-l0zzug.pages.dev
+    path: /
+    v2ray-http-upgrade: false
+- client-fingerprint: chrome
+  flow: ''
+  name: 韩国|@ripaojiedian
+  network: ws
+  port: 18245
+  server: 211.219.251.27
+  servername: senflarelink-node-l0zzug.pages.dev
+  tls: true
+  type: vless
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-l0zzug.pages.dev
+    path: '%2F'
