@@ -1,1 +1,15 @@
-proxies: []
+proxies:
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇪🇪EE_1|2.2MB/s
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: O8AF53e8IMV5TKnIzohgInkW5CD0bRCQnyXhmZUiJyk
+    short-id: '!!str 4d74686c4207cc92'
+  server: 652d3et.ee5.h1clayd.shop
+  servername: 652d3et.ee5.h1clayd.shop
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
