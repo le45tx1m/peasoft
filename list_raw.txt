@@ -89,16 +89,8 @@ vless://8313ab67-115b-4256-8fd4-211af22466e0@104.192.82.94:443?sni=www.17173.com
 vmess://eyJ2IjogIjIiLCAicHMiOiAi576O5Zu9NHxAcmlwYW9qaWVkaWFuIiwgImFkZCI6ICIxODguMjA4LjQ5LjYiLCAicG9ydCI6ICIxMTM3MSIsICJhaWQiOiAwLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAidGxzIjogInRscyIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAic25pIjogInhtZmhscHkuY29tIn0=
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@188.208.49.18:19999#%E7%BE%8E%E5%9B%BD3%7C%40ripaojiedian
 vless://b21ad2f4-9e4e-4258-80de-5c862cd612c5@137.175.6.36:443?sni=www.apple.com&flow=xtls-rprx-vision&fp=chrome&security=reality&pbk=-qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU&sid=757dc37bbfc27a79#%E7%BE%8E%E5%9B%BD6%7C%40ripaojiedian
-hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.233.38.91:47751?insecure=1&sni=api.push.apple.com&obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY#%F0%9F%87%B3%F0%9F%87%B1NL_1%7C2.5MB/s
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6UVozQ1hxaGtnNFI5Z1BGa1QvTlJYRUpPQlIzVWdGOXkvbzBaWVpIM3VsMD0=@52.215.204.80:443#%F0%9F%87%A9%F0%9F%87%AADE_1%7C1.8MB/s
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=0&sni=hk.catxstar.com#JP_speednode_0046
 https://18.182.134.122:443
-https://mrwdfNTD8M79LCukCieldrqZWqs=:exaxgqkKkd0TAMrCxeonWg==@twmoon1-cdn-route.couldflare-cdn.com:1443
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@152.233.20.235:19999#%F0%9F%87%A9%F0%9F%87%AADE_3%7C1.6MB/s
 trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1#JP_speednode_0047
-vless://5d01aab9-4daf-4d0b-b4b7-467774895419@164.138.2.35:8443?sni=apple.com&flow=xtls-rprx-vision-udp443&fp=edge&security=tls#%F0%9F%87%AB%F0%9F%87%B7FR_1%7C1.5MB/s
-vless://f8d52ece-fad4-478d-875d-df6eed3befa7@45.88.182.244:8443?sni=stream.study.golangwikito.cfd&fp=firefox&security=tls#%F0%9F%87%AB%F0%9F%87%AEFI_1%7C1.1MB/s
-vless://7914b0c4-dbef-437c-8034-13f45ea204ea@194.93.63.253:443?sni=pl.bubahero.com&flow=xtls-rprx-vision-udp443&fp=firefox&security=tls#%F0%9F%87%B5%F0%9F%87%B1PL_1%7C1.0MB/s
 https://142.44.210.129:443
 https://159.69.94.125:443
 https://193.233.75.115:443
@@ -120,6 +112,7 @@ https://82.66.235.221:443
 https://0720c874-35e8-11ef-aa88-f23c913c8d2b:0720c874-35e8-11ef-aa88-f23c913c8d2b@12587198-tcxds0-tdq4vj-1l0qa.fr.oshuawei.com:443
 socks5://ks8783236c597:-D3s0GRfhYcd9Z4vaBy04ina@87.83.236.186:62000
 https://fan.240104.xyz:443
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=0&sni=hk.catxstar.com#JP_speednode_0046
 https://null:null@103.97.88.154:443
 https://null:null@185.140.209.235:443
 https://null:null@84.17.47.125:9002
